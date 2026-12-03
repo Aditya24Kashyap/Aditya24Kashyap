@@ -1,9 +1,15 @@
 # About Me
 
 <picture>
-    <source media="(prefers-color-scheme: light)"
-    srcset="https://www.gitskins.com/api/section/pixel-room?username=aditya24kashyap&mode=light&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/pixel-room?username=aditya24kashyap&mode=dark&v=2026-11-11" width="100%" alt="Aditya Kashyap's pixel studio" />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://www.gitskins.com/api/section/pixel-room?username=aditya24kashyap&mode=light&v=2026-11-11"
+  />
+  <img
+    src="https://www.gitskins.com/api/section/pixel-room?username=aditya24kashyap&mode=dark&v=2026-11-11"
+    width="100%"
+    alt="Aditya Kashyap's pixel studio"
+  />
 </picture>
 
 <p align="center">
